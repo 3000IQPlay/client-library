@@ -301,7 +301,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | Hephaestus          | https://github.com/Zane2b2t/Hephaestus // https://github.com/Frontear/HephaestusClient            |
 | Hiassi.su           | https://github.com/3000IQPlay/hiassi.su                 |
 | HilariousWare       | https://github.com/SirHilarious/HilariousWare           |
-| Hitler https://github.com/Megalodon555/Hitler-1.8.9-forge-port-src            |
+| Hitler              | https://github.com/Megalodon555/Hitler-1.8.9-forge-port-src            |
 | HitlerHax           | https://github.com/Yaimsputnik5/HitlerHax-Leak          |
 | Hitori              | https://github.com/cattyngmd/HitoriClient // https://github.com/PlutoSolutions/Hitori-Client |
 | Hmxix               | https://github.com/cubk/HmxixClient-opensource           |
@@ -313,7 +313,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | HuqaloV             | https://github.com/ferderplays/HuqaloV                  |
 | Huzuni              | https://github.com/XxlunimexX/Huzuni-1.11               |
 | Huzuni+2 / HuzuniPlusTwo | https://github.com/Huzuniplus/Huzuniplus2          |
-| Huzuni 5.1 https://github.com/Megalodon555/Huzuni-5.1-Forge-1.8.9-Port        |
+| Huzuni 5.1          | https://github.com/Megalodon555/Huzuni-5.1-Forge-1.8.9-Port        |
 | Hydra               | https://hydraclient.com                                 |
 | HydraWare           | https://github.com/aglostic/hydraware-cracked           |
 | HydraWare Plus / HydraWare+ | https://github.com/SkidFxcte/Hydrawareplus-cracked |
@@ -646,7 +646,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | Ruby                | https://github.com/RealzPrestige/Ruby                   |
 | Ruhama              | https://github.com/chris2rich/Ruhama                    |
 | Ruhama+             | https://github.com/rolkoztm/ruhama-plus-with-jar        |
-| Ruhama Ported https://github.com/Megalodon555/Ruhama-Client-Ported            |
+| Ruhama Ported       | https://github.com/Megalodon555/Ruhama-Client-Ported            |
 | RusherHack          | https://rusherhack.org // https://crystalpvp.ru/rusherhack/ |
 | RussianWare         | https://github.com/d2hv/RussianWare                     |
 | Rustme              | https://github.com/oyzipfile/Rustme-Clients-Source-Code |
