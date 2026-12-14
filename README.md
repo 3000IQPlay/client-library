@@ -67,7 +67,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | Azorius.club | https://github.com/haychk/azorius.club |
 | AzuraX              | https://intent.store // https://github.com/Endemic1337/Azura-Client |
 | Azure               | https://github.com/Intel-i80486-DX4/Azure-For-Everyone  |
-| Backdoored          | https://github.com/RIPBackdoored/Backdoored-1.8.2-Source-Leak |
+| Backdoored          | https://github.com/Megalodon555/Backdoored-1.6-SRC-Rebuild // https://github.com/RIPBackdoored/Backdoored-1.8.2-Source-Leak |
 | Badlion+ / BadlionPlus | https://github.com/oyzipfile/badlion-plus-SRC // https://github.com/unfidelity/badlionplus |
 | Banan+ / BananPlus  | https://github.com/Kanianan/b-archive                   |
 | Bandito.club        | https://github.com/gerald0mc/bandito.club               |
@@ -219,7 +219,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | FabricHax           | https://github.com/pranavgade20/FabricHax               |
 | Fabuls | https://github.com/WalmartSolutions/Fabuls-1.0 |
 | FallenMod           | https://github.com/4wl/FallenUtilMod                    |
-| FamilyFunPack       | https://github.com/anOtherAnalyse/FamilyFunPack         |
+| FamilyFunPack       | https://github.com/anOtherAnalyse/FamilyFunPack // https://github.com/Megalodon555/FamilyFunPack-ClickGUI         |
 | FartHack.cc         | https://github.com/CumHax/FartHax.cc                    |
 | FDP                 | https://github.com/SkidderMC/FDPClient                  |
 | FemHack             | https://github.com/Femey/Femhack                        |
@@ -253,7 +253,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | FurryWare           | https://github.com/Intel-i80486-DX4/FurryWare-B40       |
 | Fusion | https://github.com/deadshxll/fusion |
 | Future              | https://github.com/TwoNick/future-1.21.1 // https://futureclient.net // https://crystalpvp.ru/future/ // https://github.com/PlutoSolutions/Future |
-| FutureX             | https://github.com/RaptorClientDevelopment/futrexclientsource // https://github.com/chris2rich/FutureX |
+| FutureX             | https://github.com/Megalodon555/FutureX-1.0.0-BLD-SRC-REBUILD //https://github.com/RaptorClientDevelopment/futrexclientsource |
 | Fyra | https://github.com/Sxmurai/fyra |
 | Galacticc | https://github.com/Kopamed/Galacticc |
 | Galactie            | https://github.com/maxgamesNL/Galactite                 |
@@ -301,6 +301,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | Hephaestus          | https://github.com/Zane2b2t/Hephaestus // https://github.com/Frontear/HephaestusClient            |
 | Hiassi.su           | https://github.com/3000IQPlay/hiassi.su                 |
 | HilariousWare       | https://github.com/SirHilarious/HilariousWare           |
+| Hitler              | https://github.com/Megalodon555/Hitler-1.8.9-forge-port-src            |
 | HitlerHax           | https://github.com/Yaimsputnik5/HitlerHax-Leak          |
 | Hitori              | https://github.com/cattyngmd/HitoriClient // https://github.com/PlutoSolutions/Hitori-Client |
 | Hmxix               | https://github.com/cubk/HmxixClient-opensource           |
@@ -311,7 +312,8 @@ This repository contains a comprehensive list of various clients. Please note th
 | HT+ Rewrite / HTPlus Rewrite | https://github.com/HT-Rewrite/Overruling-Client         |
 | HuqaloV             | https://github.com/ferderplays/HuqaloV                  |
 | Huzuni              | https://github.com/XxlunimexX/Huzuni-1.11               |
-| Huzuni+2 / HuzuniPlusTwo | https://github.com/Huzuniplus/Huzuniplus2               |
+| Huzuni+2 / HuzuniPlusTwo | https://github.com/Huzuniplus/Huzuniplus2          |
+| Huzuni 5.1          | https://github.com/Megalodon555/Huzuni-5.1-Forge-1.8.9-Port        |
 | Hydra               | https://hydraclient.com                                 |
 | HydraWare           | https://github.com/aglostic/hydraware-cracked           |
 | HydraWare Plus / HydraWare+ | https://github.com/SkidFxcte/Hydrawareplus-cracked |
@@ -443,7 +445,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | MawouteClient       | https://github.com/VenuzWeeb/mawoutehack                |
 | MayhemClient        | https://github.com/martin010919/Mayhem_client           |
 | MaywrWare           | https://github.com/maywr/maywrware                      |
-| McDonald            | https://github.com/MOMIN5/McDonald-1.1.7-Cracked-and-SRC |
+| McDonald            |https://github.com/Megalodon555/McDonald-Client-BLD-SRC-REBUILD // https://github.com/MOMIN5/McDonald-1.1.7-Cracked-and-SRC |
 | MClient++ / MClientPlusPlus | https://github.com/MClientMCPE/MClientPlusPlus          |
 | MCPClient | https://github.com/wrrulosdev/mcpclient |
 | MedusaWare          | https://github.com/4wl/MedusaWare                       |
@@ -644,6 +646,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | Ruby                | https://github.com/RealzPrestige/Ruby                   |
 | Ruhama              | https://github.com/chris2rich/Ruhama                    |
 | Ruhama+             | https://github.com/rolkoztm/ruhama-plus-with-jar        |
+| Ruhama Ported       | https://github.com/Megalodon555/Ruhama-Client-Ported            |
 | RusherHack          | https://rusherhack.org // https://crystalpvp.ru/rusherhack/ |
 | RussianWare         | https://github.com/d2hv/RussianWare                     |
 | Rustme              | https://github.com/oyzipfile/Rustme-Clients-Source-Code |
@@ -826,7 +829,7 @@ This repository contains a comprehensive list of various clients. Please note th
 | XG42                | https://github.com/Skitttyy/xg-42-cracked // https://github.com/4wl/XG42 |
 | Xl Client | https://github.com/2young2care/Xl-Client-Beta-finally- // https://github.com/2young2care/Last-Xl-Client-Beta |
 | XSWare              | https://github.com/XSS6-2b2t/XSWARE-RELEASE             |
-| Xulu                | https://github.com/Elementars/Xulu-v1.5.2 // https://github.com/The-Gopro336-Archive/XULU_Buildable_SRC |
+| Xulu                | https://github.com/Megalodon555/Xulu-1.5.2-src // https://github.com/Elementars/Xulu-v1.5.2 |
 | Xulu+ / XuluPlus    | https://github.com/master7720/XuluPlus                  |
 | Xyla | https://github.com/Tehnicki1/Xyla |
 | Yasashii            | https://github.com/TerrificTable/Yasashii-Rewrite       |
